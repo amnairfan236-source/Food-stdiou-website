@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Studio — Culinary Lounge & Cafe | Jaranwala</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Studio Ribbon -->
+  <div class="studio-ribbon">
+    <span><i class="fa-solid fa-wand-magic-sparkles"></i> Interactive Concept Preview • Crafted for <strong>Food Studio Jaranwala</strong></span>
+  </div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="nav-wrapper">
+    <nav class="pill-nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span> FOOD <strong>STUDIO</strong>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#bento">Vibe</a>
+        <a href="#menu">Curated Menu</a>
+        <a href="#reserve">Table & Order</a>
+        <a href="#location">Find Us</a>
+      </div>
+      <a href="#reserve" class="nav-btn">Book / Order <i class="fa-solid fa-arrow-up-right"></i></a>
+      <button class="burger" id="burgerBtn" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></button>
+    </nav>
+  </header>
+
+  <!-- Split Editorial Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="pill-tag">
+          <i class="fa-solid fa-star"></i> 4.5 Rated • Circular Road, Jaranwala
+        </div>
+        <h1>Where smoky <em>BBQ</em> meets modern <em>Cafe</em> craft.</h1>
+        <p>A contemporary dining studio in the heart of Jaranwala—serving signature grilled fish, velvety reshmi kababs, and artisan coffee till midnight.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-dark">Explore Menu</a>
+          <a href="#reserve" class="btn-emerald"><i class="fa-brands fa-whatsapp"></i> Instant Order</a>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <strong>12 PM – 12 AM</strong>
+            <span>Open All Week</span>
+          </div>
+          <div class="divider"></div>
+          <div>
+            <strong>Family Lounge</strong>
+            <span>Private & Group Dining</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card main-photo">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Signature BBQ Platter" />
+          <div class="floating-badge">
+            <i class="fa-solid fa-fire"></i>
+            <div>
+              <strong>Chef’s Signature</strong>
+              <span>Charcoal Grilled Platter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid Experience -->
+  <section class="bento-section" id="bento">
+    <div class="container">
+      <div class="bento-grid">
+        <div class="bento-box box-espresso">
+          <span class="mini-label">01 / THE KITCHEN</span>
+          <h3>Fresh Marinades, Live Charcoal</h3>
+          <p>Every fish fillet and kabab skewer is prepared fresh upon order—zero shortcuts, pure flavor.</p>
+          <i class="fa-solid fa-fire-flame-curved bg-icon"></i>
+        </div>
+
+        <div class="bento-box box-cream">
+          <span class="mini-label">02 / THE SPACE</span>
+          <h3>Designed for Family Gatherings</h3>
+          <p>Warm lighting, comfortable seating, and quick table service on Circular Road.</p>
+          <i class="fa-solid fa-utensils bg-icon"></i>
+        </div>
+
+        <div class="bento-box box-emerald">
+          <span class="mini-label">03 / DIRECT ORDER</span>
+          <h3>1-Tap WhatsApp Checkout</h3>
+          <p>No app downloads—pick dishes below and send directly to 0311-7180007.</p>
+          <i class="fa-brands fa-whatsapp bg-icon"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Showcase -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="mini-label">CURATED SELECTION</span>
+          <h2>Studio Menu Preview</h2>
+        </div>
+        <div class="tabs" id="categoryTabs">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="grill">Grill & Fish</button>
+          <button class="tab" data-filter="burgers">Burgers & Pizza</button>
+          <button class="tab" data-filter="cafe">Cafe Bar</button>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="dish-card" data-type="grill">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80" alt="Grilled Fish" />
+            <span class="dish-tag">Most Loved</span>
+          </div>
+          <div class="dish-body">
+            <h3>Signature Masala Grilled Fish</h3>
+            <p>Tender seasonal fish seared over live coals with lemon-herb glaze & mint dip.</p>
+            <button class="add-btn" data-dish="Signature Masala Grilled Fish">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+
+        <div class="dish-card" data-type="grill">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80" alt="Reshmi Kabab" />
+            <span class="dish-tag">House Classic</span>
+          </div>
+          <div class="dish-body">
+            <h3>Velvet Reshmi Kabab</h3>
+            <p>Cream-infused minced chicken skewers grilled golden with aromatic spices.</p>
+            <button class="add-btn" data-dish="Velvet Reshmi Kabab">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+
+        <div class="dish-card" data-type="burgers">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Smash Burger" />
+            <span class="dish-tag">Crispy</span>
+          </div>
+          <div class="dish-body">
+            <h3>Studio Double Crunch Zinger</h3>
+            <p>Golden crispy fillet, cheddar melt, house studio sauce & seasoned fries.</p>
+            <button class="add-btn" data-dish="Studio Double Crunch Zinger">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+
+        <div class="dish-card" data-type="burgers">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Artisan Pizza" />
+            <span class="dish-tag">Chef Special</span>
+          </div>
+          <div class="dish-body">
+            <h3>Smoked Tikka Crown Pizza</h3>
+            <p>Hand-stretched crust stuffed with mozzarella, smoky tikka & black olives.</p>
+            <button class="add-btn" data-dish="Smoked Tikka Crown Pizza">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+
+        <div class="dish-card" data-type="cafe">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Iced Caramel Latte" />
+            <span class="dish-tag">Cafe Bar</span>
+          </div>
+          <div class="dish-body">
+            <h3>Roasted Caramel Frappe</h3>
+            <p>Chilled espresso blended creamy with sea-salt caramel drizzle.</p>
+            <button class="add-btn" data-dish="Roasted Caramel Frappe">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+
+        <div class="dish-card" data-type="grill">
+          <div class="dish-img">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80" alt="Family BBQ Platter" />
+            <span class="dish-tag">For Sharing</span>
+          </div>
+          <div class="dish-body">
+            <h3>Grand Jaranwala BBQ Platter</h3>
+            <p>Reshmi kabab, malai boti, spicy tikka, garlic naan & three signature dips.</p>
+            <button class="add-btn" data-dish="Grand Jaranwala BBQ Platter">
+              <i class="fa-solid fa-plus"></i> Add to WhatsApp Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Section 1: Signature Deals & Family Combos -->
+  <section class="deals-section" id="deals">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="mini-label">VALUE COMBOS</span>
+          <h2>Studio Feast & Family Deals</h2>
+        </div>
+        <p class="sub-note">1-click combo selection for quick family dinners & hangouts</p>
+      </div>
+
+      <div class="deals-grid">
+        <div class="deal-card">
+          <div class="deal-top">
+            <span class="deal-badge">2–3 PERSONS</span>
+            <i class="fa-solid fa-fire-flame-curved"></i>
+          </div>
+          <h3>The Circular Road Grill Box</h3>
+          <ul class="deal-items">
+            <li><i class="fa-solid fa-check"></i> Half Masala Grilled Fish</li>
+            <li><i class="fa-solid fa-check"></i> 4 pcs Velvet Reshmi Kabab</li>
+            <li><i class="fa-solid fa-check"></i> 2 Garlic Naan & Mint Raita</li>
+          </ul>
+          <button class="add-btn deal-btn" data-dish="Circular Road Grill Box Deal">
+            <i class="fa-solid fa-plus"></i> Select This Combo
+          </button>
+        </div>
+
+        <div class="deal-card featured-deal">
+          <div class="deal-top">
+            <span class="deal-badge gold">BESTSELLER • 4–5 PERSONS</span>
+            <i class="fa-solid fa-crown"></i>
+          </div>
+          <h3>Grand Family Studio Feast</h3>
+          <ul class="deal-items">
+            <li><i class="fa-solid fa-check"></i> Full BBQ Platter (Tikka, Boti & Kabab)</li>
+            <li><i class="fa-solid fa-check"></i> 1 Large Smoked Tikka Crown Pizza</li>
+            <li><i class="fa-solid fa-check"></i> 1.5L Drink & Signature House Sauces</li>
+          </ul>
+          <button class="add-btn deal-btn-light" data-dish="Grand Family Studio Feast">
+            <i class="fa-solid fa-plus"></i> Select This Combo
+          </button>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-top">
+            <span class="deal-badge">CAFE DUO</span>
+            <i class="fa-solid fa-mug-hot"></i>
+          </div>
+          <h3>Midnight Burger & Frappe Duo</h3>
+          <ul class="deal-items">
+            <li><i class="fa-solid fa-check"></i> 2 Studio Double Crunch Zingers</li>
+            <li><i class="fa-solid fa-check"></i> Loaded Masala Fries Basket</li>
+            <li><i class="fa-solid fa-check"></i> 2 Roasted Caramel Frappes</li>
+          </ul>
+          <button class="add-btn deal-btn" data-dish="Midnight Burger & Frappe Duo">
+            <i class="fa-solid fa-plus"></i> Select This Combo
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Guest Reviews & Circular Road Location -->
+  <section class="proof-section" id="reviews">
+    <div class="container proof-grid">
+      <div class="reviews-col">
+        <span class="mini-label">LOCAL FAVORITE • 4.5 ★ ON GOOGLE</span>
+        <h2>Loved Across Jaranwala</h2>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best grilled fish and reshmi kabab on Circular Road! Peaceful family environment and freshly served food."</p>
+          <strong>— Verified Google Diner • Family Dinner</strong>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great spot for late-night hangouts. Both their BBQ platter and cold coffee hit the mark every time."</p>
+          <strong>— Local Food Guide • Jaranwala</strong>
+        </div>
+      </div>
+
+      <div class="map-col">
+        <div class="map-frame">
+          <iframe
+            title="Food Studio Circular Road Jaranwala"
+            src="https://www.google.com/maps?q=Food+Studio+Restaurant+Circular+Road+Jaranwala&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="map-caption">
+          <div>
+            <strong>Food Studio Restaurant & Cafe</strong>
+            <span>Circular Road, Jaranwala • Open 12:00 PM – 12:00 AM</span>
+          </div>
+          <a href="https://maps.google.com/?q=Food+Studio+Restaurant+Circular+Road+Jaranwala" target="_blank" class="dir-link">
+            Directions <i class="fa-solid fa-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order & Table Reservation Studio -->
+  <section class="reserve-section" id="reserve">
+    <div class="container">
+      <div class="reserve-card">
+        <div class="reserve-info">
+          <span class="mini-label light">DIRECT ORDERING</span>
+          <h2>Send Your Order or Book a Family Table</h2>
+          <p>Tap "+ Add to WhatsApp Order" on any dish above—your items automatically appear here ready to send.</p>
+          <div class="contact-pills">
+            <span><i class="fa-solid fa-location-dot"></i> Circular Road, Jaranwala</span>
+            <span><i class="fa-solid fa-phone"></i> 0311-7180007</span>
+          </div>
+        </div>
+
+        <form id="orderForm" class="reserve-form">
+          <div class="input-pair">
+            <input type="text" id="userName" placeholder="Your Name" required />
+            <select id="serviceType">
+              <option value="Home Delivery">Home Delivery</option>
+              <option value="Takeaway Pickup">Takeaway Pickup</option>
+              <option value="Family Table Booking">Family Table Booking</option>
+            </select>
+          </div>
+          <textarea id="selectedDishes" rows="3" placeholder="Selected dishes or number of guests..." required></textarea>
+          <input type="text" id="userNote" placeholder="Jaranwala Address or Preferred Dining Time" required />
+          <button type="submit" class="submit-wa">
+            <i class="fa-brands fa-whatsapp"></i> Send Directly on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer class="footer" id="location">
+    <div class="container footer-flex">
+      <div>
+        <a href="#" class="brand"><span class="brand-dot"></span> FOOD <strong>STUDIO</strong></a>
+        <p>Restaurant & Cafe • Circular Road, Jaranwala • Open 12:00 PM – 12:00 AM</p>
+      </div>
+      <div class="footer-note">
+        Concept Website Prototype designed for Food Studio Jaranwala
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
